@@ -24,7 +24,7 @@
         <Label Text="Tytuł notatki: " />
         <Entry x:Name="EntryTytul" />
 
-        <Label Text="Treść notatki: " />
+        <Label Text="Tresc notatki: " />
         <Entry x:Name="EntryTresc" />
 
         <Button Text="DODAJ" TextColor="MediumBlue" BackgroundColor="LightGray" />
