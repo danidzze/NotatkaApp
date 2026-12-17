@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace NotatkaApp
+namespace NotatkaApp;
     public class Notatka
     {
         public string Tytul { get; set; }
